@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@color/global_screen_background_color"
+    android:orientation="vertical"
+    tools:context=".ui.journey.game.JourneyGameMatchActivity">
+
+    <!-- Assuming you have a standard NavigationBar layout -->
+    <include android:id="@+id/navigation_bar" layout="@layout/navigation_bar" />
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/matching_game_recycler_view"
+        android_layout_height="match_parent" android_layout_width="match_parent"
+        android_padding="8dp" tools:listitem="@layout/item_matching_game" />
+
+</LinearLayout>
